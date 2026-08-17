@@ -2,8 +2,8 @@ import { useState, useCallback } from 'react';
 
 const Home = () => {
 
-   const [email, setEmail] = useState(null);
-   const [room, setRoom] = useState(null);
+   const [email, setEmail] = useState("");
+   const [room, setRoom] = useState("");
 
 
    const handleSubmitForm = useCallback((e) => {
